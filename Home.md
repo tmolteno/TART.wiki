@@ -1,11 +1,11 @@
-The TART is a Radio Telescope developed by the [Electronics Research Group](https://tart.elec.ac.nz) in Dunedin, New Zealand. 
+The TART is an open-source Radio Telescope developed by the [Electronics Research Group](https://tart.elec.ac.nz) in Dunedin, New Zealand. TART telescopes are operating in New Zealand and South Africa.
 
-* [Live Telescope Interface](https://tart.elec.ac.nz/signal) for a TART near Dunedin, New Zealand.
+* Live images from the [Telescope Interface](https://tart.elec.ac.nz/signal) for a TART in New Zealand.
 * Prototype [Next Generation Web Interface](https://tart.now.sh)
 * [[Getting Started]]
 * [[TART Hardware]]
 * [[TART Software]]
-* [[Research]] Some Researchers using TART
+* [[Research]] Some research projects using TART,
 
 ## Citing TART
 
