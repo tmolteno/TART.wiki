@@ -1,4 +1,4 @@
-This is the next version of TART. Expected completion date is November 2020.
+This is the next version of TART. 
 
 It features fibre connections between basestation and the radio hubs. Each radio hub can socket up to 24 radios, and there can be up to 4 radio hubs for a total of 96 receivers. The fibre connections can have a maximum distance of around 100m.
 
