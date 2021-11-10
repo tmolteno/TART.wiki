@@ -10,6 +10,8 @@ Then download a set
 
 ## Using wsclean
 
+This will make a basic image that doesn't really do clean at all. Its pretty awful really. 
+
     wsclean -v -scale 0.1 -size 1750 1750  -make-psf  -pol RR tart.ms
 
 ## Using disko
