@@ -6,7 +6,7 @@ First create a measurement set from the TART telescope. This is done using the t
 
 Then download a set
 
-    tart2ms --ms test.ms
+    tart2ms --ms tart.ms
 
 ## Using wsclean
 
