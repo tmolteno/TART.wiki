@@ -4,9 +4,9 @@ First create a measurement set from the TART telescope. This is done using the t
 
     sudo pip3 install tart2ms --upgrade
 
-Then download a set
+Then download a some JSON data from the TART and save it as a measurement set.
 
-    tart2ms --ms tart.ms
+    tart2ms --api https://tart.elec.ac.nz/signal --ms tart.ms
 
 ## Using wsclean
 
@@ -18,7 +18,9 @@ This will make a basic image that doesn't really do clean at all. Its pretty awf
 
 ## Using disko
 
-   sudo pip3 install disko --upgrade
+This uses an experimental package that makes round images.
+
+    sudo pip3 install disko --upgrade
 
     disko --ms ${MS} --SVG  \
 		--arcmin 60 --nside 24 --fov 170 --nvis 5000 \
